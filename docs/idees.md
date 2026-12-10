@@ -1,5 +1,5 @@
 # Idées hors cahier des charges
 
-À ne pas coder avant la fin du projet.
+- Modèle de pull request automatique (`.github/pull_request_template.md`) : Quoi / Pourquoi / Vérification
 
 -
